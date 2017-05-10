@@ -1,5 +1,14 @@
-# 本项目相关参考文档
----
-* [原项目链接](https://coding.net/u/phodal/p/growth/git)
-* [Growth-2.0-API](https://github.com/unclexiao/growth/wiki/Growth-2.0-API-%E5%9C%B0%E5%9D%80)
-* [Growth-社区-API](https://github.com/unclexiao/growth/wiki/Growth-%E7%A4%BE%E5%8C%BA-API)
+
+## Growth 内容
+
+地址：[https://git.oschina.net/unclexiao/slash/tree/master](https://git.oschina.net/unclexiao/slash/tree/master)    
+
+
+## 首页 API
+
+名称               |   API 地址
+------------------|-----------------
+学习路线           | https://unclexiao.oschina.io/slash/awesome/api/all.json
+练手项目           | https://unclexiao.oschina.io/slash/project/api/all.json
+高效工具           | https://unclexiao.oschina.io/slash/toolbox/api/all.json
+文章精选           | https://unclexiao.oschina.io/slash/articles/api/all.json
